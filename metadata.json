@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Labour Connect - India's Rural Workforce Platform",
+  "description": "A production-ready platform connecting laborers, work providers, and vehicle owners across India with localized filtering and AI-powered matching.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
